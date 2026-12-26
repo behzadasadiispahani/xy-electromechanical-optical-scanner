@@ -21,7 +21,7 @@ The scanner operates as a single-pixel 256 × 256 imaging system across three in
 
 The circuit was simulated in Proteus ISIS (Scanner.DSN) and laid out in Altium Designer, consisting of a main control/driver board and a modular sensor head PCB:
 
-| ![Main Controller PCB (Top / Bottom)](https://github.com/behzadasadiispahani/xy-electromechanical-optical-scanner/blob/main/Hardware/Top.png) |	![TCS230 Sensor Breakout PCB](https://github.com/behzadasadiispahani/xy-electromechanical-optical-scanner/blob/main/Hardware/Top%20TCL230.png) |
+![Main Controller PCB (Top / Bottom)](https://github.com/behzadasadiispahani/xy-electromechanical-optical-scanner/blob/main/Hardware/Top.png) |	![TCS230 Sensor Breakout PCB](https://github.com/behzadasadiispahani/xy-electromechanical-optical-scanner/blob/main/Hardware/Top%20TCL230.png)
 
 📸 Physical Prototype & Custom Optical Aperture Head
 
