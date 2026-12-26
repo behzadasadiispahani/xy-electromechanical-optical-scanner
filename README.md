@@ -29,7 +29,7 @@ The physical prototype was built using two orthogonally mounted CD-ROM linear st
 
 | Complete X-Y Scanner & Controller | TCS230 Sensor & Optical Baffle Head | PIC18F452 Controller & USB Interface |
 | :---: | :---: | :---: |
-| ![Scanner Assembly](Hardware/Scanner_Assembly.jpg) | ![TCS230 Optical Head](Hardware/TCS230_Optical_Head.jpg) | ![Controller Board](Hardware/Controller_Board.jpg) |
+| ![Scanner Assembly](https://github.com/behzadasadiispahani/xy-electromechanical-optical-scanner/blob/main/Hardware/Scanner_Assembly.JPG) | ![TCS230 Optical Head](https://github.com/behzadasadiispahani/xy-electromechanical-optical-scanner/blob/main/Hardware/TCS230_Optical_Head.JPG) | ![Controller Board](https://github.com/behzadasadiispahani/xy-electromechanical-optical-scanner/blob/main/Hardware/Controller_Board.JPG) |
 
 🎯 Optical Sensor Characterization & Calibration
 
