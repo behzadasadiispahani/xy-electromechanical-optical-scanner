@@ -27,7 +27,9 @@ Main Controller PCB (Top / Bottom)	TCS230 Sensor Breakout PCB
 
 The physical prototype was built using two orthogonally mounted CD-ROM linear stepper assemblies housed under a glass scan platen. To solve ambient light leakage and pixel-to-pixel optical cross-talk without expensive optics, a custom optical collimator/baffle was fabricated around the TCS230 sensor using a precision-cut elastomer light shield and a narrow aperture tube flanked by dual white illumination LEDs:
 
-Complete X-Y Scanner & Controller	TCS230 Sensor & Optical Baffle Head	PIC18F452 Controller & USB Interface
+| Complete X-Y Scanner & Controller | TCS230 Sensor & Optical Baffle Head | PIC18F452 Controller & USB Interface |
+| :---: | :---: | :---: |
+| ![Scanner Assembly](Hardware/Scanner_Assembly.jpg) | ![TCS230 Optical Head](Hardware/TCS230_Optical_Head.jpg) | ![Controller Board](Hardware/Controller_Board.jpg) |
 
 🎯 Optical Sensor Characterization & Calibration
 
