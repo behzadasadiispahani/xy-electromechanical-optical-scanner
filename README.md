@@ -1,4 +1,5 @@
 X-Y Electromechanical Optical Image Scanner (PIC18F452 & TCS230)
+Archived Academic Hardware/Firmware R&D Project (2012–2014) — Preserved in its original form.
 
 An end-to-end electromechanical optical scanner built from scratch without a camera—leveraging repurposed CD-ROM precision linear mechanisms for X-Y motion, a custom PIC18F452 controller PCB, bare-metal Embedded C firmware (mikroC) utilizing hardware CCP1 period capture, a TCS230 programmable light-to-frequency color sensor, and a Java desktop suite for calibration and bidirectional raster image reconstruction.
 
